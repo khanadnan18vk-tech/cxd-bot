@@ -48,7 +48,7 @@ bot.commands.set("cmds", (bot, msg) => {
 });
 
 // LOGIN — replace YOUR_BOT_TOKEN_HERE locally with your reset token
-bot.login("MTQ0ODczOTAyOTU1MzExOTMwMw.GjTxDo.O-24CnNQjgJW8LiLKfhKL8U8ZtyAstz18DKQkE");
+bot.login(process.env.TOKEN);
 
 // ===========================
 // PART 2 — MODERATION SYSTEM
